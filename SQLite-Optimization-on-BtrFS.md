@@ -1,4 +1,4 @@
-**This page is still in progress**
+#_**This page is still in progress**_
 
 SQLite provides two journal modes, `RBJ` and `WAL`. `OFF` and `MEM` journal modes are actually not a journaling. 
 Both are well-known to everybody who uses SQLite. 
